@@ -17,6 +17,10 @@
 		30DDEBDA0DA406FD94F50391 /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD02B66156C224B20C4F611E /* AppLinks.swift */; };
 		3A635887BE54170D61CBBD26 /* TicketCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B06CB75AEEC0E8736FDDABC /* TicketCard.swift */; };
 		46D8B4E6CFA95449B1AC0F87 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA5BAB508844B7C9DE27383E /* AppTheme.swift */; };
+		4A91C0E2B7D85F163A4C8E11 /* SetupResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A91C0E2B7D85F163A4C8E01 /* SetupResolver.swift */; };
+		4A91C0E2B7D85F163A4C8E12 /* RemoteEntryProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A91C0E2B7D85F163A4C8E02 /* RemoteEntryProbe.swift */; };
+		4A91C0E2B7D85F163A4C8E13 /* LaunchSessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A91C0E2B7D85F163A4C8E03 /* LaunchSessionStore.swift */; };
+		4A91C0E2B7D85F163A4C8E14 /* WebDocumentSurfaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A91C0E2B7D85F163A4C8E04 /* WebDocumentSurfaceView.swift */; };
 		4D0471F2A3B5620738419520 /* VisitJournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C9360E1F2A4519627308419 /* VisitJournalView.swift */; };
 		4F10C3D1EEB273352E92D69E /* TaskFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA828D9371803C1444357B9A /* TaskFormView.swift */; };
 		5E6E48373B7915508C7E0BF7 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B02AD77067DC24E91E2866CB /* AppDelegate.swift */; };
@@ -52,6 +56,10 @@
 		3C9360E1F2A4519627308419 /* VisitJournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitJournalView.swift; sourceTree = "<group>"; };
 		3D843CFC0F9AF23A07FEF16B /* DestinationFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DestinationFormView.swift; sourceTree = "<group>"; };
 		41B0AF04854F6C24D0EE1E7F /* ScreenBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenBackground.swift; sourceTree = "<group>"; };
+		4A91C0E2B7D85F163A4C8E01 /* SetupResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupResolver.swift; sourceTree = "<group>"; };
+		4A91C0E2B7D85F163A4C8E02 /* RemoteEntryProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntryProbe.swift; sourceTree = "<group>"; };
+		4A91C0E2B7D85F163A4C8E03 /* LaunchSessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSessionStore.swift; sourceTree = "<group>"; };
+		4A91C0E2B7D85F163A4C8E04 /* WebDocumentSurfaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebDocumentSurfaceView.swift; sourceTree = "<group>"; };
 		52FEFAAC35AF2CF897C812F4 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		5A1B82C3D4E67F18A9B20C31 /* CoverImageStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverImageStore.swift; sourceTree = "<group>"; };
 		5B6D762737E83F94CF8A4470 /* TripTasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripTasksView.swift; sourceTree = "<group>"; };
@@ -123,6 +131,17 @@
 			path = Tasks;
 			sourceTree = "<group>";
 		};
+		4A91C0E2B7D85F163A4C8E20 /* setup */ = {
+			isa = PBXGroup;
+			children = (
+				4A91C0E2B7D85F163A4C8E03 /* LaunchSessionStore.swift */,
+				4A91C0E2B7D85F163A4C8E02 /* RemoteEntryProbe.swift */,
+				4A91C0E2B7D85F163A4C8E01 /* SetupResolver.swift */,
+				4A91C0E2B7D85F163A4C8E04 /* WebDocumentSurfaceView.swift */,
+			);
+			path = setup;
+			sourceTree = "<group>";
+		};
 		4E1A69D4F2B87C46F1D70A92 /* Stats */ = {
 			isa = PBXGroup;
 			children = (
@@ -179,6 +198,7 @@
 			children = (
 				EEC56DCFBDB887BBB2DD9A8B /* App */,
 				DF7E63F7A59AC6705093DB22 /* Components */,
+				4A91C0E2B7D85F163A4C8E20 /* setup */,
 				B851EEF6C4787586FFD0D787 /* Models */,
 				F5C783BEA5C179E6C7FD8666 /* Persistence */,
 				19FC650A11A4E85533FBEFD3 /* Resources */,
@@ -397,6 +417,10 @@
 				D6C494D2D226BA37A8FBF27A /* SettingsView.swift in Sources */,
 				4F10C3D1EEB273352E92D69E /* TaskFormView.swift in Sources */,
 				E72B002B0C3102F86804142B /* TripTasksView.swift in Sources */,
+				4A91C0E2B7D85F163A4C8E11 /* SetupResolver.swift in Sources */,
+				4A91C0E2B7D85F163A4C8E12 /* RemoteEntryProbe.swift in Sources */,
+				4A91C0E2B7D85F163A4C8E13 /* LaunchSessionStore.swift in Sources */,
+				4A91C0E2B7D85F163A4C8E14 /* WebDocumentSurfaceView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -417,13 +441,12 @@
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Voyantree uses your location and compass heading to point at the next walking stop on your route and show live distance.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.van.v0y3ntr33tr8v3lc0mp3ss;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -557,13 +580,12 @@
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Voyantree uses your location and compass heading to point at the next walking stop on your route and show live distance.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.1;
+				MARKETING_VERSION = 1.2;
 				PRODUCT_BUNDLE_IDENTIFIER = com.van.v0y3ntr33tr8v3lc0mp3ss;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
